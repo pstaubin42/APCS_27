@@ -14,6 +14,8 @@ class starter {
         int diff = sc.nextInt();
         sc.nextLine();
 
+        
+
         /* 
             Basics of the game:
             - Given a set of words, the player must memorize the colors
@@ -55,7 +57,9 @@ class starter {
                     - Tell the user if they lost or won
                     - If they lost, print out the correct series of colors and end the game
                     - If they won, start a new round with one more word (start back at step 1)
-            */
+            */ 
+           int count = 1;
+           
 
 
         }
