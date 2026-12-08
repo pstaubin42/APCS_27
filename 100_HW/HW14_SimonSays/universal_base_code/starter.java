@@ -59,7 +59,24 @@ class starter {
                     - If they won, start a new round with one more word (start back at step 1)
             */ 
            int count = 1;
-           
+           while (true) {
+            for (int i = 0; i < count; i ++) {
+                System.out.println(getColorWord());
+            }
+            
+            for (int i = 0; i < count i++) {
+
+            }
+            if () {
+
+            } else {
+                break;
+            }
+        
+
+
+
+           }
 
 
         }

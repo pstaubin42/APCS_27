@@ -10,9 +10,13 @@ import java.util.Random;
 
 class starter {
 	public static void main(String args[]) {
-		// Your code goes below here
-		BaseClass test = new BaseClass();
-
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter a full name, first and last");
+		String name = sc.nextLine();
+ 
+		int spaInd = name.indexOf(" ");
+		System.out.println("The last name is: ");
+		System.out.println(name.substring(spaInd + 1));
 
 		
 	}

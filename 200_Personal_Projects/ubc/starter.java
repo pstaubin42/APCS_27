@@ -10,35 +10,34 @@ import java.util.Random;
 
 class starter {
 	public static void main(String args[]) {
-		// -----------------------
-		int a = 8;
-		// -------------------
-		int divi = a-1;
-		boolean isPrime = false;
 
-		while (divi > 0) {
-			if(a%divi != 0){
-				isPrime = true;
-				break;
-			} else {
-				divi--;
-				isPrime = false;
+		Square [][] sqr = new Square[8][8];
+		
+		for(int i = 0; i < sqr.length; i++){
+			fillArray(sqr[i]);
+		}
+		
+		
+	
+
+		for(int i = 0; i < sqr.length; i++){
+			for(int j = 0; j<8; j++){
+				System.out.print(sqr[j][i].display);
 			}
-			
-			
-			
+			System.out.println();
 		}
 
-		if (isPrime){
-			System.out.println("True");
-		} else {
-			System.out.println("False");
-		}
-
-
-		//return isPrime;
 
 
 		
 	}
+
+	public static void fillArray(Square [] arr){
+		
+		for (int i = 0; i < arr.length; i ++) {
+			arr[i] = new Square();
+	 	}
+	}
+
+
 }
